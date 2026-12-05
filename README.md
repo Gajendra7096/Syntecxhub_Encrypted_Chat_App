@@ -34,35 +34,6 @@ python client.py Bob --host 127.0.0.1 --port 5000 --key chat.key
 
 Type a message and press Enter. Use `/quit` to disconnect.
 
-### Run in VS Code's integrated terminal
-
-One server and two client terminals can be opened on the same computer:
-
-1. Open the project in VS Code.
-2. Open the terminal with **Ctrl + `**.
-3. In terminal 1, start the server:
-
-   ```powershell
-   cd D:\Syntecxhub\Syntecxhub_Encrypted_Chat_App
-   python server.py --host 127.0.0.1 --port 5000 --key chat.key --log chat.log
-   ```
-
-4. Click the **+** button in the Terminal panel to create terminal 2, then start Alice:
-
-   ```powershell
-   cd D:\Syntecxhub\Syntecxhub_Encrypted_Chat_App
-   python client.py Alice --host 127.0.0.1 --port 5000 --key chat.key
-   ```
-
-5. Click **+** again to create terminal 3, then start Bob:
-
-   ```powershell
-   cd D:\Syntecxhub\Syntecxhub_Encrypted_Chat_App
-   python client.py Bob --host 127.0.0.1 --port 5000 --key chat.key
-   ```
-
-All three terminals stay on the same computer and connect through `127.0.0.1`.
-Use one terminal for the server and a separate terminal for each chat user.
 
 ### Connect from another computer on your local network
 
