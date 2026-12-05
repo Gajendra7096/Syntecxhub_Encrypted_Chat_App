@@ -1,0 +1,4 @@
+chat.key
+chat.log
+__pycache__/
+*.py[cod]
