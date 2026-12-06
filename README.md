@@ -10,7 +10,7 @@ A concurrent TCP chat application that encrypts every message with AES-256-GCM.
 ## Setup
 
 ```powershell
-cd D:\Syntecxhub\Syntecxhub_Encrypted_Chat_App
+cd the folder and write this comment lines 
 python -m pip install -r requirements.txt
 python server.py --generate-key
 ```
